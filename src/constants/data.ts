@@ -49,14 +49,14 @@ export const workExperiences = [
       "Windows",
       "Servers",
     ],
-  projects: [
-      {
-        name: "I maintained, developed, and installed various systems on workstations and servers.",
-        description: "",
-        link: "",
-      },
-    ],
-  },
+    projects: [
+        {
+          name: "I maintained, installed, and provided training on various systems for Windows and Linux workstations and servers.",
+          description: "",
+          link: "",
+        },
+      ],
+    },
   {
     id: 2,
     company: "Demola - 2 Months",
@@ -89,8 +89,8 @@ export const workExperiences = [
     ],
     projects: [
       {
-        name: "Autonomous drone fleet for Emergency services",
-        description: "Autonomous drone fleet that can be remotely controlled by the emergency services",
+        name: "Autonomous drone fleet with remote control capability — More in the projects section.",
+        description: "",
         link: "https://www.youtube.com/watch?v=4woO_ZCdlvg",
       },
     ],
@@ -117,7 +117,7 @@ export const workExperiences = [
     ],
     projects: [
       {
-        name: "I contributed to the front-end and back-end development of the Forest of Pinja app. The main goal was to convert the old Visual Basic code into modern C# code.",
+        name: "Primarily investigated and resolved software bugs, performed functional and regression testing, and documented software changes in both Finnish and English. Completed approximately 60 tickets during the internship. Used Jira for task management and Git and SVN for version control.",
         description: "",
         link: "",
       },
